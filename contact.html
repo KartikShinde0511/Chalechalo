@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Chalo Chale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy:#123047; --blue:#0b7ca4; --orange:#f7941d; --cream:#f8f5ef; --text:#263a47; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Poppins,Arial,sans-serif; color:var(--text); background:var(--cream); }
+    nav { height:78px; display:flex; align-items:center; justify-content:space-between; padding:0 7%; background:#fff; box-shadow:0 2px 15px rgba(18,48,71,.08); }
+    .logo { font-size:1.45rem; font-weight:800; color:var(--navy); text-decoration:none; letter-spacing:-.5px; }
+    .logo span { color:var(--orange); }
+    .nav-links { display:flex; gap:28px; align-items:center; list-style:none; margin:0; padding:0; }
+    .nav-links a { color:var(--navy); text-decoration:none; font-size:.92rem; font-weight:500; }
+    .nav-links a:hover, .nav-links a.active { color:var(--orange); }
+    .hero { min-height:290px; display:grid; place-items:center; text-align:center; padding:60px 20px; color:#fff; background:linear-gradient(110deg,rgba(10,43,63,.91),rgba(11,124,164,.72)),url('https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1600&q=80') center/cover; }
+    .hero p { margin:0 0 8px; font-size:.9rem; letter-spacing:2px; text-transform:uppercase; color:#ffd59c; }
+    .hero h1 { margin:0; font:700 clamp(2.2rem,5vw,4rem)/1.15 'Playfair Display',serif; }
+    .hero .intro { max-width:580px; margin:15px auto 0; font-size:.98rem; letter-spacing:0; text-transform:none; color:#f3f7f8; }
+    .contact-wrap { max-width:1140px; margin:-52px auto 70px; padding:0 22px; position:relative; display:grid; grid-template-columns:.9fr 1.35fr; gap:28px; }
+    .details, .form-card { background:#fff; border-radius:14px; box-shadow:0 12px 35px rgba(20,50,65,.11); }
+    .details { padding:42px 36px; background:var(--navy); color:#fff; }
+    .details h2, .form-card h2 { margin:0 0 10px; font-size:1.55rem; }
+    .details > p { margin:0 0 30px; color:#cddce3; line-height:1.7; font-size:.9rem; }
+    .detail { display:flex; gap:15px; margin:23px 0; align-items:flex-start; }
+    .detail-icon { width:40px; height:40px; flex:0 0 40px; display:grid; place-items:center; border-radius:50%; background:rgba(255,255,255,.12); color:#ffbc61; font-size:1.1rem; }
+    .detail strong { display:block; font-size:.88rem; margin-bottom:3px; }
+    .detail a, .detail div span { color:#d8e8ee; font-size:.84rem; text-decoration:none; }
+    .socials { margin-top:32px; display:flex; gap:10px; }
+    .socials a { width:33px; height:33px; border:1px solid rgba(255,255,255,.35); border-radius:50%; display:grid; place-items:center; color:#fff; text-decoration:none; font-size:.78rem; }
+    .form-card { padding:42px; }
+    .form-card > p { margin:0 0 25px; color:#73808a; font-size:.9rem; }
+    form { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .full { grid-column:1/-1; }
+    label { display:block; margin-bottom:7px; color:var(--navy); font-size:.8rem; font-weight:600; }
+    input, select, textarea { width:100%; padding:12px 14px; border:1px solid #dce4e7; border-radius:6px; outline:none; color:var(--text); font:400 .88rem Poppins,sans-serif; background:#fff; }
+    input:focus, select:focus, textarea:focus { border-color:var(--blue); box-shadow:0 0 0 3px rgba(11,124,164,.1); }
+    textarea { min-height:116px; resize:vertical; }
+    button { border:0; border-radius:6px; justify-self:start; padding:13px 27px; background:var(--orange); color:#fff; font:600 .88rem Poppins,sans-serif; cursor:pointer; transition:.2s; }
+    button:hover { background:#db7d0d; transform:translateY(-1px); }
+    footer { padding:23px 7%; text-align:center; background:#0d2638; color:#b7c5cd; font-size:.8rem; }
+    @media (max-width:760px) { nav { height:auto; min-height:70px; padding:16px 6%; flex-wrap:wrap; gap:12px; } .nav-links { gap:14px; flex-wrap:wrap; } .contact-wrap { grid-template-columns:1fr; margin-top:-32px; } .details,.form-card { padding:30px 24px; } form { grid-template-columns:1fr; } .full { grid-column:auto; } }
+  </style>
+</head>
+<body>
+  <!-- Keep this navbar markup identical to the navbar on your other pages. -->
+  <nav>
+    <a class="logo" href="index.html">Chalo<span>Chale</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="destination.html">Destinations</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div><p>We would love to hear from you</p><h1>Let’s plan your next escape</h1><p class="intro">Questions, travel ideas, or a dream destination in mind? Our team is ready to help.</p></div>
+    </section>
+    <section class="contact-wrap">
+      <aside class="details">
+        <h2>Get in touch</h2>
+        <p>Send us a note and our travel specialists will get back to you as soon as possible.</p>
+        <div class="detail"><div class="detail-icon">✉</div><div><strong>Email us</strong><a href="mailto:hello@chalochale.com">hello@chalochale.com</a></div></div>
+        <div class="detail"><div class="detail-icon">☎</div><div><strong>Call us</strong><a href="tel:+919876543210">+91 98765 43210</a></div></div>
+        <div class="detail"><div class="detail-icon">⌖</div><div><strong>Visit us</strong><span>India · Exploring everywhere</span></div></div>
+        <div class="socials"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Twitter">𝕏</a></div>
+      </aside>
+      <section class="form-card">
+        <h2>Send a message</h2>
+        <p>Tell us a little about your travel plans.</p>
+        <form action="#" method="post">
+          <div><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required></div>
+          <div><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+          <div class="full"><label for="subject">I’m interested in</label><select id="subject" name="subject"><option>Planning a trip</option><option>Tour packages</option><option>Booking support</option><option>Other enquiry</option></select></div>
+          <div class="full"><label for="message">Your message</label><textarea id="message" name="message" placeholder="Where would you like to go?"></textarea></div>
+          <div class="full"><button type="submit">Send message</button></div>
+        </form>
+      </section>
+    </section>
+  </main>
+  <footer>© 2026 ChaloChale. Travel more, worry less.</footer>
+</body>
+</html>
